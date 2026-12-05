@@ -228,11 +228,11 @@
   <nav class="hud" id="hud" aria-label="이력서 도구">
     <button type="button" id="btnFullscreen" title="전체화면">전체화면</button>
     <span class="sep" id="fsSep"></span>
-    <a class="hud-btn hud-pdf" id="btnPdf" href="./assets/김민수_이력서ver3.pdf" download="김민수_이력서ver3.pdf">PDF 다운로드</a>
+    <a class="hud-btn hud-pdf" id="btnPdf" href="./assets/김민수_이력서ver4.pdf" download="김민수_이력서ver4.pdf">PDF 다운로드</a>
   </nav>
 
   <script>
-    const PAGES_DATA = [{"index": 0, "img": "./assets/resume_p1.png", "alt": "김민수 이력서 1페이지", "hotspots": [{"label": "GitHub 프로필 열기", "uri": "https://github.com/kimminsu0519", "left": 15.9, "top": 45.691, "width": 18.559, "height": 1.75}, {"label": "포트폴리오 열기", "uri": "https://kimminsu0519.github.io/portfolio", "left": 15.9, "top": 47.651, "width": 22.841, "height": 1.75}, {"label": "이메일 보내기", "uri": "mailto:ajferhcz153@gmail.com", "left": 15.9, "top": 41.772, "width": 16.795, "height": 1.75}]}, {"index": 1, "img": "./assets/resume_p2.png", "alt": "김민수 이력서 2페이지", "hotspots": [{"label": "LSM Bot GitHub 열기", "uri": "https://github.com/kimminsu0519/LSM_Bot", "left": 7.719, "top": 8.196, "width": 7.518, "height": 1.963}, {"label": "LIBO GitHub 열기", "uri": "https://github.com/kimminsu0519/ros-repo-1", "left": 7.719, "top": 23.073, "width": 4.551, "height": 1.963}]}];
+    const PAGES_DATA = [{"index": 0, "img": "./assets/resume_p1.png", "alt": "김민수 이력서 1페이지", "hotspots": [{"label": "GitHub 프로필 열기", "uri": "https://github.com/kimminsu0519", "left": 15.9, "top": 45.691, "width": 18.559, "height": 1.75}, {"label": "포트폴리오 열기", "uri": "https://kimminsu0519.github.io/portfolio", "left": 15.9, "top": 47.651, "width": 22.841, "height": 1.75}, {"label": "이메일 보내기", "uri": "mailto:ajferhcz153@gmail.com", "left": 15.9, "top": 43.732, "width": 16.794, "height": 1.75}]}, {"index": 1, "img": "./assets/resume_p2.png", "alt": "김민수 이력서 2페이지", "hotspots": [{"label": "LSM Bot GitHub 열기", "uri": "https://github.com/kimminsu0519/LSM_Bot", "left": 7.719, "top": 8.196, "width": 7.518, "height": 1.963}, {"label": "LIBO GitHub 열기", "uri": "https://github.com/kimminsu0519/ros-repo-1", "left": 7.719, "top": 23.073, "width": 4.551, "height": 1.963}]}];
 
     const stage = document.getElementById('stage');
     const zoomLayer = document.getElementById('zoomLayer');
@@ -320,7 +320,7 @@
 
     btnPdf.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (!window.confirm('김민수_이력서ver3.pdf 파일을 다운로드하시겠습니까?')) {
+      if (!window.confirm('김민수_이력서ver4.pdf 파일을 다운로드하시겠습니까?')) {
         e.preventDefault();
       }
     });
