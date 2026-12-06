@@ -47,9 +47,17 @@
         "label": "LIBO GitHub 열기",
         "uri": "https://github.com/kimminsu0519/ros-repo-1",
         "left": 7.719,
-        "top": 23.073,
+        "top": 23.162,
         "width": 4.551,
         "height": 1.963
+      },
+      {
+        "label": "Instagram 활동 기록 열기",
+        "uri": "https://www.instagram.com/numbers._.im/",
+        "left": 16.374,
+        "top": 93.244,
+        "width": 19.312,
+        "height": 1.697
       }
     ]
   }
